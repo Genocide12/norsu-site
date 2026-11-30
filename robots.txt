@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://genocide12.github.io/norsu-site/sitemap.xml
