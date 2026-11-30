@@ -42,3 +42,34 @@ header .navgroup summary:focus-visible{outline:3px solid #769b32;outline-offset:
 .hero .stop{min-width:44px;min-height:44px}
 @media(max-width:1100px){header .navgroup details{width:100%}header .navgroup summary{white-space:normal;padding:15px 0;font-size:15px;display:flex;justify-content:space-between}header .navgroup .submenu{position:static}header .navgroup:nth-last-child(-n+3) .submenu{right:auto}header .navgroup summary:after{margin-left:12px}.hero h1{font-size:clamp(37px,8vw,72px)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Fluid layout and scroll-aware navigation */
+html{font-size:clamp(14px,0.35vw + 13px,19px);scroll-padding-top:100px}
+body{overflow-x:clip}
+header{background:#f5f5f0;transition:background .28s ease,box-shadow .28s ease,border-color .28s ease;gap:clamp(12px,1.5vw,36px);padding:clamp(12px,1.15vw,24px) clamp(18px,4vw,85px);border-bottom:1px solid #cbd2c7;backdrop-filter:none}
+header.scrolled{background:rgba(245,245,240,.12);border-color:transparent;backdrop-filter:blur(8px);text-shadow:0 0 12px #fff,0 0 4px #fff}
+header:hover,header:focus-within,header:has(nav.open),header:has(details[open]){background:#f5f5f0;border-color:var(--line);box-shadow:0 5px 25px #162b2412;text-shadow:none}
+header .brand{font-family:Manrope,Arial,sans-serif;font-size:clamp(25px,2.1vw,43px)}
+header .brand small{font-size:clamp(8px,.63vw,12px)}
+header nav{gap:clamp(12px,1.35vw,30px)}
+header .navgroup summary,header nav>a{font-family:Manrope,'Golos Text',Arial,sans-serif;font-size:clamp(15px,1.06vw,22px);font-weight:750;line-height:1.35}
+header .submenu a{font-size:clamp(15px,1vw,19px);padding:13px 15px}
+header .submenu{min-width:290px;max-width:min(400px,90vw)}
+.lang{font-family:Manrope,sans-serif;font-size:clamp(14px,1vw,19px);background:#f5f5f0aa}
+section,.content{padding:clamp(40px,6vw,140px) clamp(20px,6vw,160px)}
+.hero{padding:clamp(52px,8vw,160px) clamp(20px,6vw,160px) clamp(36px,5vw,110px);min-height:82svh}
+.hero.servicehero{min-height:68svh}
+.hero h1{font-size:clamp(38px,7vw,144px);max-width: min(1200px,100%);overflow-wrap:anywhere}
+.hero.servicehero h1{font-size:clamp(32px,5.3vw,110px)}
+.hero p{font-size:clamp(16px,1.3vw,25px)}
+h2{font-size:clamp(30px,4.2vw,90px)}
+h3{font-size:clamp(22px,2.3vw,44px)}
+.card{padding:clamp(22px,3vw,64px)}
+.card p,.list li{overflow-wrap:anywhere}
+.list li{font-size:clamp(16px,1.4vw,25px)}
+.hero video{pointer-events:none}
+.hero .stop{display:none!important}
+@media(min-width:2200px){header nav{gap:36px}.grid,.split{max-width:1900px;margin-inline:auto}}
+@media(max-width:1350px){header .brand{margin-right:auto}.menu{display:block;background:none;border:0;font-size:27px;color:var(--ink);cursor:pointer}header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);padding:12px 5% 25px;flex-direction:column;align-items:stretch;gap:0;max-height:75svh;overflow:auto}header nav.open{display:flex}header .navgroup{border-bottom:1px solid var(--line)}header .navgroup summary{font-size:17px;padding:17px 0;white-space:normal;display:flex;justify-content:space-between}header .navgroup .submenu{position:static;width:100%;max-width:none;min-width:0;box-shadow:none;border:0;background:#e8ede2;margin-bottom:12px}header nav>a{padding:17px 0}}
+@media(max-width:700px){.hero{min-height:76svh}.hero.servicehero{min-height:61svh}.grid,.split,.videos{grid-template-columns:1fr}.hero h1{letter-spacing:-.045em}.hero.servicehero h1{font-size:clamp(29px,7.7vw,50px)}header{gap:10px}.paper{padding:18px}.paper dl{grid-template-columns:1fr}footer{padding:28px 20px}.card{min-height:0}}
+@media(prefers-reduced-motion:reduce){header{transition:none}}
