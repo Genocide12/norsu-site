@@ -11,4 +11,5 @@ document.querySelectorAll(".hero video").forEach(v=>{v.muted=true;v.defaultMuted
 const header=document.querySelector("header");const updateHeader=()=>header?.classList.toggle("scrolled",window.scrollY>24);window.addEventListener("scroll",updateHeader,{passive:true});updateHeader();
 document.querySelector("#request")?.addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.target);location.href="mailto:infonorsy@mail.ru?subject="+encodeURIComponent(t("Запрос коммерческого предложения — НОРСУ","NORSU project inquiry"))+"&body="+encodeURIComponent([...d.values()].join("\n"))});
 document.querySelector("#print")?.addEventListener("click",()=>window.print());
+const revealTest=()=>{const id=location.hash.slice(1);const el=document.getElementById(id);if(el?.matches(".test-card")){el.open=true;requestAnimationFrame(()=>el.scrollIntoView({block:"start"}))}};window.addEventListener("hashchange",revealTest);revealTest();
 })();
