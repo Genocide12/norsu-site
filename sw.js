@@ -1,6 +1,6 @@
 // Only static site resources can be cached. Never intercept API calls.
 const prefix = 'norsu-site-';
-const cacheName = prefix + 'v1.0.0';
+const cacheName = prefix + 'v1.0.1';
 const files = [
   "./",
   "index.html",

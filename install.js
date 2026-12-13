@@ -1,19 +1,19 @@
 (() => {
-  const button = document.querySelector('[data-install]');
-  if (!button) return;
+  const buttons = document.querySelectorAll('[data-install]');
+  if (!buttons.length) return;
   const en = document.documentElement.lang === 'en';
   const installed = matchMedia('(display-mode: standalone)');
-  const hide = () => {button.hidden = installed.matches || !!navigator.standalone};
+  const hide = () => buttons.forEach(button => {button.hidden = installed.matches || !!navigator.standalone});
   hide();
   installed.addEventListener?.('change', hide);
   if ('serviceWorker' in navigator && window.isSecureContext) {
     navigator.serviceWorker.register('./sw.js', {scope:'./', updateViaCache:'none'})
-      .catch(() => {button.dataset.offline = 'unavailable'});
+      .catch(() => buttons.forEach(button => {button.dataset.offline = 'unavailable'}));
   }
   let pending;
   window.addEventListener('beforeinstallprompt', e => {e.preventDefault();pending=e});
-  window.addEventListener('appinstalled', () => {pending=null;button.hidden=true});
-  button.addEventListener('click', async () => {
+  window.addEventListener('appinstalled', () => {pending=null;buttons.forEach(button => button.hidden=true)});
+  for (const button of buttons) button.addEventListener('click', async () => {
     if (pending) {
       const offer = pending;
       pending = null;
