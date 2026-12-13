@@ -8,4 +8,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node --check site.js
+      - run: node --check install.js && node --check sw.js
       - run: python scripts/audit.py
