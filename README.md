@@ -17,7 +17,7 @@
 
 ## Установка на телефон и компьютер
 
-Откройте сайт в обычном режиме браузера и нажмите «Установить приложение» внизу страницы. Подтвердите установку, если браузер её поддерживает.
+Откройте сайт в обычном режиме браузера и нажмите значок установки в шапке или «Установить приложение» внизу страницы. Подтвердите установку, если браузер её поддерживает.
 
 - **iPhone и iPad** — в Safari нажмите «Поделиться» → «На экран Домой» → «Добавить».
 - **Android** — в Chrome откройте меню → «Добавить на главный экран» → «Установить».
@@ -29,7 +29,7 @@
 
 ## Installation
 
-Choose **Install app** in the footer of any English page. On iOS, open Safari and choose Share → Add to Home Screen. Pages and illustrations work offline after the first online visit. Video needs an internet connection.
+Use the install icon in the header or choose **Install app** in the footer of any English page. On iOS, open Safari and choose Share → Add to Home Screen. Pages and illustrations work offline after the first online visit. Video needs an internet connection.
 
 ## Проверки
 
